@@ -1,0 +1,9 @@
+(sym_lib_table
+  (lib
+    (name "Mabuchi_RS555_Custom")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/Mabuchi_RS555_Custom.kicad_sym")
+    (options "")
+    (descr "Custom schematic symbol for Mabuchi RS-555PJ-3255")
+  )
+)

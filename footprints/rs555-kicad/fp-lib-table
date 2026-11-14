@@ -1,0 +1,9 @@
+(fp_lib_table
+  (lib
+    (name "Mabuchi_RS555_Custom")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/Mabuchi_RS555_Custom.pretty")
+    (options "")
+    (descr "Approximate RS-555PJ-3255 motor terminal footprint")
+  )
+)
