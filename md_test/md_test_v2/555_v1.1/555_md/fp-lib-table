@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Mabuchi_MS555VM_Custom") (type "KiCad") (uri "C:/Users/ichim/Documents/GitHub/Ariake2026offseasonKairo/md_test/md_test_v2/555_v1.1/ms555vm-kicad/Mabuchi_MS555VM_Custom.pretty") (options "") (descr ""))
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "WeAct_STM32G474CET6") (type "KiCad") (uri "${KIPRJMOD}/KiCad_WeAct_STM32G474CET6/WeAct_STM32G474CET6.kicad_sym") (options "") (descr ""))
+)

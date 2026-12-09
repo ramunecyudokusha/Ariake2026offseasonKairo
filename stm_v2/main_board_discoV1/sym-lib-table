@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "XIAO_ESP32C5") (type "KiCad") (uri "${KIPRJMOD}/lib/XIAO_ESP32C5.kicad_sym") (options "") (descr ""))
+	(lib (name "GY-6500") (type "KiCad") (uri "${KIPRJMOD}/lib/GY-6500.kicad_sym") (options "") (descr ""))
+	(lib (name "KC2520K24_0000C10E00") (type "KiCad") (uri "${KIPRJMOD}/lib/LIB_KC2520K24.0000C10E00/KC2520K24.0000C10E00/KiCad/KC2520K24_0000C10E00.kicad_sym") (options "") (descr ""))
+)

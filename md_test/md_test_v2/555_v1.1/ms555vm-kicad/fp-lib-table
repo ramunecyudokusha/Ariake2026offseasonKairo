@@ -1,0 +1,9 @@
+(fp_lib_table
+  (lib
+    (name "Mabuchi_MS555VM_Custom")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/Mabuchi_MS555VM_Custom.pretty")
+    (options "")
+    (descr "MS-555VM-5524 mechanical rear-terminal footprint (RS-555PJ-3255 electrical target)")
+  )
+)

@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "XIAO_ESP32C5") (type "KiCad") (uri "${KIPRJMOD}/lib/XIAO_ESP32C5.pretty") (options "") (descr ""))
+	(lib (name "GY-6500") (type "KiCad") (uri "${KIPRJMOD}/lib/GY-6500.pretty") (options "") (descr ""))
+)

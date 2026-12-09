@@ -1,0 +1,9 @@
+(sym_lib_table
+  (lib
+    (name "Mabuchi_MS555VM_Custom")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/Mabuchi_MS555VM_Custom.kicad_sym")
+    (options "")
+    (descr "Custom schematic symbol for MS-555VM-5524 mechanical / RS-555PJ-3255 electrical target")
+  )
+)

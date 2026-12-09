@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "KC2520K240000C10E00"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "KC2520K240000C10E00")
+        (spec "default")
+    )
+)
