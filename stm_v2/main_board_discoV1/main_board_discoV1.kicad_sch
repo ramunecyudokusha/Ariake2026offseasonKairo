@@ -8535,8 +8535,8 @@
 		)
 	)
 	(rectangle
-		(start 280.67 215.9)
-		(end 306.07 234.95)
+		(start 270.51 200.66)
+		(end 295.91 219.71)
 		(stroke
 			(width 0)
 			(type default)
@@ -8548,7 +8548,7 @@
 	)
 	(text "エンコーダピン"
 		(exclude_from_sim no)
-		(at 292.1 217.17 0)
+		(at 281.94 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8667,6 +8667,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "19f2e2db-b6be-4876-a881-aef19a6b9905")
+	)
+	(junction
+		(at 224.79 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a4cf31b-6c2e-41f0-a8c1-0d8fadda01fe")
 	)
 	(junction
 		(at 204.47 215.9)
@@ -8843,7 +8849,7 @@
 		(uuid "630c65f9-5b14-4bf7-b345-807fe4c99fee")
 	)
 	(junction
-		(at 237.49 261.62)
+		(at 229.87 264.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "638844ef-a128-456c-bf80-4428b9f49a24")
@@ -8961,12 +8967,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "82a19887-5292-49b7-bb75-c56100e1370f")
-	)
-	(junction
-		(at 224.79 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "849270dc-9a5c-429a-9805-4be18d38b232")
 	)
 	(junction
 		(at 321.31 52.07)
@@ -9281,12 +9281,6 @@
 		(uuid "e7547e03-8b9b-434f-98e6-09cd4768d91b")
 	)
 	(junction
-		(at 224.79 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e76774d4-177d-4e58-84e4-480e199ab7ee")
-	)
-	(junction
 		(at 350.52 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9359,7 +9353,7 @@
 		(uuid "fa8f8ba3-23e6-4da2-9f0e-5ae98dee1ada")
 	)
 	(junction
-		(at 237.49 254)
+		(at 229.87 256.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fc836c45-f7ee-407d-ad63-fa050281165b")
@@ -9458,7 +9452,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 224.79) (xy 293.37 224.79)
+			(xy 280.67 209.55) (xy 283.21 209.55)
 		)
 		(stroke
 			(width 0)
@@ -9708,6 +9702,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 76.2) (xy 224.79 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1106b0d1-aaa4-4354-8daf-03551f732e75")
+	)
+	(wire
+		(pts
 			(xy 187.96 132.08) (xy 187.96 137.16)
 		)
 		(stroke
@@ -9728,7 +9732,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 261.62) (xy 237.49 261.62)
+			(xy 218.44 264.16) (xy 229.87 264.16)
 		)
 		(stroke
 			(width 0)
@@ -9778,7 +9782,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 254) (xy 248.92 250.19)
+			(xy 241.3 256.54) (xy 241.3 252.73)
 		)
 		(stroke
 			(width 0)
@@ -10038,7 +10042,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 229.87) (xy 293.37 229.87)
+			(xy 280.67 214.63) (xy 283.21 214.63)
 		)
 		(stroke
 			(width 0)
@@ -10218,7 +10222,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 261.62) (xy 226.06 256.54)
+			(xy 218.44 264.16) (xy 218.44 259.08)
 		)
 		(stroke
 			(width 0)
@@ -10508,6 +10512,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 82.55) (xy 226.06 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a7c8968-239a-4183-ae49-fc8268ab4ee1")
+	)
+	(wire
+		(pts
 			(xy 372.11 180.34) (xy 372.11 175.26)
 		)
 		(stroke
@@ -10765,16 +10779,6 @@
 			(type default)
 		)
 		(uuid "46164e42-ebfe-4dae-826e-90c00cf15a05")
-	)
-	(wire
-		(pts
-			(xy 220.98 82.55) (xy 226.06 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "474bf8ca-54ee-4044-ad96-7b78ef6a8a03")
 	)
 	(wire
 		(pts
@@ -11438,7 +11442,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 93.98) (xy 220.98 93.98)
+			(xy 220.98 93.98) (xy 224.79 93.98)
 		)
 		(stroke
 			(width 0)
@@ -11508,7 +11512,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 256.54) (xy 222.25 256.54)
+			(xy 218.44 259.08) (xy 214.63 259.08)
 		)
 		(stroke
 			(width 0)
@@ -11668,7 +11672,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 219.71) (xy 293.37 219.71)
+			(xy 280.67 204.47) (xy 283.21 204.47)
 		)
 		(stroke
 			(width 0)
@@ -11888,7 +11892,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 227.33) (xy 293.37 227.33)
+			(xy 280.67 212.09) (xy 283.21 212.09)
 		)
 		(stroke
 			(width 0)
@@ -11945,16 +11949,6 @@
 			(type default)
 		)
 		(uuid "8514fab4-86d9-447c-867b-ff2e73d1aa23")
-	)
-	(wire
-		(pts
-			(xy 220.98 76.2) (xy 224.79 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "852e2e3d-1ae8-4d45-839d-6631bf359937")
 	)
 	(wire
 		(pts
@@ -12478,6 +12472,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 91.44) (xy 226.06 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4d895f2-9dfb-4f06-bd8d-830cc8c9b86a")
+	)
+	(wire
+		(pts
 			(xy 27.94 95.25) (xy 27.94 101.6)
 		)
 		(stroke
@@ -12498,7 +12502,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 261.62) (xy 248.92 266.7)
+			(xy 241.3 264.16) (xy 241.3 269.24)
 		)
 		(stroke
 			(width 0)
@@ -12718,7 +12722,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 255.27) (xy 237.49 254)
+			(xy 229.87 257.81) (xy 229.87 256.54)
 		)
 		(stroke
 			(width 0)
@@ -12768,7 +12772,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 254) (xy 224.79 254)
+			(xy 214.63 256.54) (xy 217.17 256.54)
 		)
 		(stroke
 			(width 0)
@@ -12988,7 +12992,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 254) (xy 248.92 254)
+			(xy 229.87 256.54) (xy 241.3 256.54)
 		)
 		(stroke
 			(width 0)
@@ -13118,16 +13122,6 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 73.66) (xy 226.06 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "caa2ae70-a558-4220-99ba-ac0d4fed89fd")
-	)
-	(wire
-		(pts
 			(xy 187.96 107.95) (xy 187.96 96.52)
 		)
 		(stroke
@@ -13228,7 +13222,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 222.25) (xy 293.37 222.25)
+			(xy 280.67 207.01) (xy 283.21 207.01)
 		)
 		(stroke
 			(width 0)
@@ -13568,16 +13562,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 48.26) (xy 224.79 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e126f26c-006b-48b5-a0a7-12cfa69e0bbf")
-	)
-	(wire
-		(pts
 			(xy 53.34 73.66) (xy 53.34 74.93)
 		)
 		(stroke
@@ -13688,7 +13672,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 254) (xy 237.49 254)
+			(xy 224.79 256.54) (xy 229.87 256.54)
 		)
 		(stroke
 			(width 0)
@@ -13728,7 +13712,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 261.62) (xy 248.92 261.62)
+			(xy 229.87 264.16) (xy 241.3 264.16)
 		)
 		(stroke
 			(width 0)
@@ -13798,16 +13782,6 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 91.44) (xy 226.06 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e99789b7-2047-494f-90c7-53170c523eab")
-	)
-	(wire
-		(pts
 			(xy 43.18 214.63) (xy 43.18 219.71)
 		)
 		(stroke
@@ -13845,6 +13819,16 @@
 			(type default)
 		)
 		(uuid "ee31e4e8-eed2-449a-bdf5-09c51acd5088")
+	)
+	(wire
+		(pts
+			(xy 220.98 73.66) (xy 226.06 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee4c4a62-d70d-4817-b85e-add11531ced2")
 	)
 	(wire
 		(pts
@@ -14028,7 +14012,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 260.35) (xy 237.49 261.62)
+			(xy 229.87 262.89) (xy 229.87 264.16)
 		)
 		(stroke
 			(width 0)
@@ -14848,7 +14832,7 @@
 	)
 	(global_label "en_a"
 		(shape input)
-		(at 290.83 219.71 180)
+		(at 280.67 204.47 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14858,7 +14842,7 @@
 		)
 		(uuid "6934f596-6099-404e-ac66-3b93a22aad30")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 283.4906 219.71 0)
+			(at 273.3306 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15568,7 +15552,7 @@
 	)
 	(global_label "en_b"
 		(shape input)
-		(at 290.83 224.79 180)
+		(at 280.67 209.55 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15578,7 +15562,7 @@
 		)
 		(uuid "c32a3a66-e3aa-4189-95b1-bfa39638a4c1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 283.4906 224.79 0)
+			(at 273.3306 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15832,7 +15816,7 @@
 	)
 	(global_label "en-x"
 		(shape input)
-		(at 290.83 227.33 180)
+		(at 280.67 212.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15842,7 +15826,7 @@
 		)
 		(uuid "e520751a-d96e-4ca1-a01c-07ca3694f37d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 283.0067 227.33 0)
+			(at 272.8467 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16096,7 +16080,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 215.9 73.66 0)
+		(at 215.9 76.2 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16104,10 +16089,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0a079ac3-6171-4b48-9115-77197d180e40")
 		(property "Reference" "J12"
-			(at 216.535 68.58 0)
+			(at 215.9 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16117,7 +16101,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 216.535 71.12 0)
+			(at 216.535 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16127,7 +16111,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal"
-			(at 215.9 73.66 0)
+			(at 215.9 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16138,7 +16122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 73.66 0)
+			(at 215.9 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16149,7 +16133,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 215.9 73.66 0)
+			(at 215.9 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17226,7 +17210,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 215.9 91.44 0)
+		(at 215.9 93.98 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17234,10 +17219,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2e9e3e8b-60eb-49b0-ab61-78b9a4c49803")
 		(property "Reference" "J14"
-			(at 216.535 86.36 0)
+			(at 216.535 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17247,7 +17231,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 216.535 88.9 0)
+			(at 216.535 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17257,7 +17241,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal"
-			(at 215.9 91.44 0)
+			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17268,7 +17252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 91.44 0)
+			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17279,7 +17263,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 215.9 91.44 0)
+			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17545,7 +17529,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 215.9 82.55 0)
+		(at 215.9 85.09 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17553,10 +17538,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "305949d8-c6e7-4152-9263-7cecefcaa917")
 		(property "Reference" "J13"
-			(at 216.535 77.47 0)
+			(at 216.535 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17566,7 +17550,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 216.535 80.01 0)
+			(at 216.535 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17576,7 +17560,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal"
-			(at 215.9 82.55 0)
+			(at 215.9 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17587,7 +17571,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 82.55 0)
+			(at 215.9 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17598,7 +17582,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 215.9 82.55 0)
+			(at 215.9 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17815,6 +17799,86 @@
 			(project "main_board_discoV1"
 				(path "/4479dee2-6b2a-4350-b437-171d6265328d"
 					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 311.15 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "325ddb0a-8b6c-4b6b-abdf-edc63c2e1e59")
+		(property "Reference" "J22"
+			(at 311.785 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 311.785 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal"
+			(at 311.15 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.15 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 311.15 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0e06701a-c9ee-4379-a7e2-9832fa1a8544")
+		)
+		(pin "1"
+			(uuid "68c8dcdf-19f6-4240-ad3d-310cb9090d6d")
+		)
+		(instances
+			(project "main_board_discoV1"
+				(path "/4479dee2-6b2a-4350-b437-171d6265328d"
+					(reference "J22")
 					(unit 1)
 				)
 			)
@@ -18065,6 +18129,86 @@
 			(project "main_board_discoV1"
 				(path "/4479dee2-6b2a-4350-b437-171d6265328d"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 215.9 67.31 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3fa1cfb2-51fa-4392-bb47-63d25f4b5d90")
+		(property "Reference" "J11"
+			(at 216.535 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 216.535 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal"
+			(at 215.9 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 215.9 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3a1aaaf5-fc83-43fd-8266-bc22b8f66476")
+		)
+		(pin "1"
+			(uuid "6e43ef70-7be3-4641-9162-0bec33d58e04")
+		)
+		(instances
+			(project "main_board_discoV1"
+				(path "/4479dee2-6b2a-4350-b437-171d6265328d"
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -18661,7 +18805,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x05_Socket")
-		(at 298.45 224.79 0)
+		(at 288.29 209.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18671,7 +18815,7 @@
 		(dnp no)
 		(uuid "4c8cfde5-3813-43a5-91e9-a739427e4aee")
 		(property "Reference" "J16"
-			(at 299.72 223.5199 0)
+			(at 289.56 208.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18682,7 +18826,7 @@
 			)
 		)
 		(property "Value" "Conn_01x05_Socket"
-			(at 284.48 232.41 0)
+			(at 274.32 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18693,7 +18837,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_S5B-XH-A-1_1x05_P2.50mm_Horizontal"
-			(at 298.45 224.79 0)
+			(at 288.29 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18704,7 +18848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 298.45 224.79 0)
+			(at 288.29 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18715,7 +18859,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 298.45 224.79 0)
+			(at 288.29 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18912,7 +19056,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 228.6 254 180)
+		(at 220.98 256.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18923,7 +19067,7 @@
 		(fields_autoplaced yes)
 		(uuid "5232bd57-1791-4986-b6b7-f38eeae6a26f")
 		(property "Reference" "D6"
-			(at 228.9175 248.3589 0)
+			(at 221.2975 250.8989 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18933,7 +19077,7 @@
 			)
 		)
 		(property "Value" "D_Schottky"
-			(at 228.9175 250.8989 0)
+			(at 221.2975 253.4389 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18943,7 +19087,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 228.6 254 0)
+			(at 220.98 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18954,7 +19098,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 254 0)
+			(at 220.98 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18965,7 +19109,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 228.6 254 0)
+			(at 220.98 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19965,7 +20109,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 217.17 256.54 0)
+		(at 209.55 259.08 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -19976,7 +20120,7 @@
 		(dnp no)
 		(uuid "70c37fd9-c1d1-41ef-9f76-8d057be6ef78")
 		(property "Reference" "J15"
-			(at 222.25 248.92 0)
+			(at 214.63 251.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19987,7 +20131,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 222.25 251.46 0)
+			(at 214.63 254 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19998,7 +20142,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
-			(at 217.17 256.54 0)
+			(at 209.55 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20009,7 +20153,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 256.54 0)
+			(at 209.55 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20020,7 +20164,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 217.17 256.54 0)
+			(at 209.55 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20047,7 +20191,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 248.92 266.7 0)
+		(at 241.3 269.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20058,7 +20202,7 @@
 		(fields_autoplaced yes)
 		(uuid "74b9dd79-0a7d-416a-a45e-40cfca74603b")
 		(property "Reference" "#PWR022"
-			(at 248.92 273.05 0)
+			(at 241.3 275.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20069,7 +20213,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 248.9201 270.51 90)
+			(at 241.3001 273.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20080,7 +20224,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 248.92 266.7 0)
+			(at 241.3 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20091,7 +20235,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 266.7 0)
+			(at 241.3 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20102,7 +20246,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 248.92 266.7 0)
+			(at 241.3 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22057,7 +22201,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 290.83 229.87 270)
+		(at 280.67 214.63 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22067,7 +22211,7 @@
 		(dnp no)
 		(uuid "86c964c6-e06a-460b-bcd6-290606f7de01")
 		(property "Reference" "#PWR029"
-			(at 284.48 229.87 0)
+			(at 274.32 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22078,7 +22222,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 286.258 229.87 0)
+			(at 276.098 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22088,7 +22232,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 290.83 229.87 0)
+			(at 280.67 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22099,7 +22243,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 290.83 229.87 0)
+			(at 280.67 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22110,7 +22254,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 290.83 229.87 0)
+			(at 280.67 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22294,7 +22438,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 237.49 257.81 0)
+		(at 229.87 260.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22305,7 +22449,7 @@
 		(fields_autoplaced yes)
 		(uuid "898833b5-9971-4b47-b4f5-ff08da17db21")
 		(property "Reference" "C34"
-			(at 240.03 255.9938 0)
+			(at 232.41 258.5338 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22316,7 +22460,7 @@
 			)
 		)
 		(property "Value" "220uF"
-			(at 240.03 258.5338 0)
+			(at 232.41 261.0738 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22327,7 +22471,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
-			(at 237.49 257.81 0)
+			(at 229.87 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22338,7 +22482,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 257.81 0)
+			(at 229.87 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22349,7 +22493,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 237.49 257.81 0)
+			(at 229.87 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22793,86 +22937,6 @@
 			(project "main_board_discoV1"
 				(path "/4479dee2-6b2a-4350-b437-171d6265328d"
 					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Pin")
-		(at 215.9 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9ed92542-ad06-407b-b2b8-6482267dd2a5")
-		(property "Reference" "J11"
-			(at 216.535 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 216.535 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal"
-			(at 215.9 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 215.9 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9f9a2625-7b07-414b-b2d5-8525ff19a938")
-		)
-		(pin "1"
-			(uuid "0f495943-cf04-437c-b65a-3ed5a8fec73c")
-		)
-		(instances
-			(project "main_board_discoV1"
-				(path "/4479dee2-6b2a-4350-b437-171d6265328d"
-					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -23635,7 +23699,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 290.83 222.25 90)
+		(at 280.67 207.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23646,7 +23710,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa576fd9-3768-4c66-9992-99ca0360635f")
 		(property "Reference" "#PWR028"
-			(at 294.64 222.25 0)
+			(at 284.48 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23657,7 +23721,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 287.02 222.2499 90)
+			(at 276.86 207.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23668,7 +23732,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 290.83 222.25 0)
+			(at 280.67 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23679,7 +23743,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 290.83 222.25 0)
+			(at 280.67 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23690,7 +23754,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 290.83 222.25 0)
+			(at 280.67 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26541,7 +26605,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 248.92 250.19 0)
+		(at 241.3 252.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26552,7 +26616,7 @@
 		(fields_autoplaced yes)
 		(uuid "eb61b53a-445a-41e8-ba50-9992bafd7d13")
 		(property "Reference" "#PWR021"
-			(at 248.92 254 0)
+			(at 241.3 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26563,7 +26627,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 248.92 245.745 0)
+			(at 241.3 248.285 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26573,7 +26637,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 248.92 250.19 0)
+			(at 241.3 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26584,7 +26648,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 250.19 0)
+			(at 241.3 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26595,7 +26659,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 248.92 250.19 0)
+			(at 241.3 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
