@@ -1,0 +1,9 @@
+Manufacturer=Kyocera AVX
+PartNumber=KC2520K24.0000C10E00
+PartCategory=Crystal or Oscillator
+PackageCategory=Other
+PinCount=4
+Version=1.1
+Released=2025-11-28 05:20:14
+Downloaded=2026-12-07 15:13:09
+3D=Y

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP KC2520K24.0000C10E00
+D 24 MHz XO (Standard) CMOS Oscillator 1.6V ~ 3.63V Standby (Power Down) 4-SMD, No Lead
+K
+F 
+$ENDCMP
+#
+#End Doc Library

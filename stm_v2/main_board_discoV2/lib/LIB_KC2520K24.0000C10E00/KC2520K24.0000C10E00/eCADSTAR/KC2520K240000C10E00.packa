@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "KC2520K24_0000C10E00"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2025-11-28-05:20:14)
+    (mountForm default
+        (footprintRef "KC2520K240000C10E00")
+        (spec "System")
+    )
+)

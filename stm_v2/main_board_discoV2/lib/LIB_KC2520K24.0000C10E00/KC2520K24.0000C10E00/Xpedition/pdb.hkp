@@ -1,0 +1,43 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "1477335/2/2.50/4/3/1"
+.Creator "SamacSys ECAD Model KC2520K24.0000C10E00"
+.Number "KC2520K24.0000C10E00"
+	..Name "KC2520K24.0000C10E00"
+		...Default
+	..Label "KC2520K24.0000C10E00"
+		...Default
+	..Desc "24 MHz XO (Standard) CMOS Oscillator 1.6V ~ 3.63V Standby (Power Down) 4-SMD, No Lead"
+	..RefPrefix "Y"
+	..TopCell "KC2520K240000C10E00"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Mouser Part Number",	"581-KC2520K24.00C10E",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/KYOCERA-AVX/KC2520K24.0000C10E00?qs=16s%2F1Hm5%252Bncei483oBW3lA%3D%3D",	"Text"
+	..Prop "Manufacturer_Name",	"Kyocera AVX",	"Text"
+	..Prop "Manufacturer_Part_Number",	"KC2520K24.0000C10E00",	"Text"
+	..Prop "Description",	"24 MHz XO (Standard) CMOS Oscillator 1.6V ~ 3.63V Standby (Power Down) 4-SMD, No Lead",	"Text"
+	..Prop "Datasheet Link",	"",	"Text"
+	..Prop "Height",	"0.8",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+	..Symbol	"SamacSys:KC2520K24.0000C10E00"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"STAND-BY FUNCTION"
+			....PinName	"CASE GND"
+			....PinName	"OUTPUT"
+			....PinName	"VCC"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"
