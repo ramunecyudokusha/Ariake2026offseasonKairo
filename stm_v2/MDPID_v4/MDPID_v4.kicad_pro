@@ -204,7 +204,9 @@
         0.635,
         1.0,
         1.27,
-        2.54
+        2.0,
+        2.54,
+        4.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -706,7 +708,7 @@
         "uuid": "6bf60173-cb9a-476d-aff4-9536bb9f9010"
       }
     ],
-    "used_designators": "",
+    "used_designators": "J6,#PWR51",
     "variants": []
   },
   "sheets": [
